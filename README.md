@@ -68,7 +68,7 @@ console.log(JSON.parse(window.render_game_to_text()));
 
 ## 제작 및 테스트
 
-Codex와 OmO CLI의 Mass ULW(GPT-6.3 Astra High)를 사용해 기획과 구현을 진행했습니다. 바다와 캐릭터는 Canvas, 로고는 SVG, 효과음은 Web Audio로 그리거나 합성합니다. 외부 이미지, 음원, 모델 서버에 의존하지 않습니다.
+바다와 캐릭터는 Canvas, 로고는 SVG, 효과음은 Web Audio로 그리거나 합성합니다. 외부 이미지, 음원, 모델 서버에 의존하지 않습니다.
 
 - Node.js 22 이상에서 `node --test tests/rescue.test.cjs`로 구조, 충돌, 점수와 추격 로직을 검사합니다.
 - `node tools/standalone.cjs`를 실행하면 인터넷 없이 전송할 수 있는 `Wake-Signal.html` 파일을 생성합니다.
